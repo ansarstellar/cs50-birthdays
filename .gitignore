@@ -1,0 +1,12 @@
+# Python/Flask
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# App data
+birthdays.db
+instance/
+.env
